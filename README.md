@@ -13,7 +13,7 @@ TMO BS from Bost-FlowStation (advanced FlowStation)
 TMO BS from YO9ION (modified FlowStation)
 # https://github.com/YO9ION/fs2-kit
 
-Multi-Mode TetraSpot (Tetra-TMO, DMR TierII-III, P25 Phase-1, NXDN, YSF, D-Star, M17, FM-Analog...etc)
+Multi-Mode TetraSpot (Tetra-TMO, DMR TierII-III, P25 Phase1/2, NXDN conv.+trunk, YSF, D-Star, M17, FM-Analog...etc)
 # https://update.tetra-poland.pl/
 
 Multi-Mode EA-Station (modified Bost-FlowStation with Tetra-TMO, DMR TierII, YSF, NXDN)
