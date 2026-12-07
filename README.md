@@ -1,24 +1,27 @@
 # Tetra-TMO-Base-Stations
 - Tetra TMO base stations for SDR Transceivers
 
-TMO BS from BlueStation (limited options)
+TMO BS from BlueStation (limited options) (a long time without updates)
 # https://github.com/MidnightBlueLabs/tetra-bluestation
 
-TMO BS from FlowStation
+TMO BS from FlowStation (a long time without updates)
 # https://github.com/razvanzeces/flowstation
 
-TMO BS from Bust-FlowStation (advanced flowstation)
+TMO BS from Bost-FlowStation (advanced FlowStation)
 # https://github.com/Aitorrio/bost-flowstation
 
-TMO BS from YO9ION (modified Flowstation)
+TMO BS from YO9ION (modified FlowStation)
 # https://github.com/YO9ION/fs2-kit
 
-Multi-Mode TetraSpot (Tetra-TMO, DMR TierII-III, P25 Phase-1, NXDN, D-Star, M17, FM-Analog)
+Multi-Mode TetraSpot (Tetra-TMO, DMR TierII-III, P25 Phase-1, NXDN, YSF, D-Star, M17, FM-Analog...etc)
 # https://update.tetra-poland.pl/
+
+Multi-Mode EA-Station (modified Bost-FlowStation with Tetra-TMO, DMR TierII, YSF, NXDN)
+# https://github.com/ea7bw1809/eastation-multi
 
 TMO BS from Nexus
 # https://github.com/invictus737/nexus-bs (archived V1-tetra only)
-# https://github.com/invictus737/nexus-bs2 (Multi-Mode) ...soon ......maybe next year !?
+# https://github.com/invictus737/nexus-bs2 (Multi-Mode) ...soon ......maybe next years !?
 
 # Build:
 - Install FlowStation ---for sxceiver---
